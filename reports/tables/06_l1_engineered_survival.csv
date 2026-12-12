@@ -1,0 +1,12 @@
+,C=0.001,C=0.003,C=0.01,C=0.03
+CREDIT_INCOME_RATIO,zeroed,zeroed,zeroed,kept
+ANNUITY_INCOME_RATIO,kept,kept,kept,kept
+CREDIT_TERM,kept,kept,kept,kept
+CREDIT_GOODS_RATIO,kept,kept,kept,kept
+INCOME_PER_PERSON,zeroed,zeroed,kept,kept
+EXT_SOURCE_MEAN,kept,kept,kept,kept
+EXT_SOURCE_MIN,zeroed,zeroed,kept,kept
+EXT_SOURCE_PROD,kept,kept,kept,zeroed
+EMPLOYED_TO_AGE_RATIO,zeroed,zeroed,kept,kept
+DOCUMENT_COUNT,zeroed,zeroed,kept,kept
+non-zero features (of 160),27,39,63,85

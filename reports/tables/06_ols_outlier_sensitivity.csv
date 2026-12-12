@@ -1,0 +1,5 @@
+scenario,n_rows,income_coef_per_1M,p_value,R2
+all rows,184115,0.01282,0.03565,0.0253
+drop the single largest income,184114,0.01552,0.01995,0.02531
+drop 3 rows with income > 5M,184112,0.01751,0.01151,0.02531
+drop 132 rows with income > 1M,183983,0.02183,0.00457,0.02535
